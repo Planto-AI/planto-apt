@@ -16,6 +16,22 @@ Description: PlantoOS desktop experience (themes, branding, Vani UI)
 
 Package: planto-desktop
 Architecture: amd64
+Version: 1.0.145
+Priority: optional
+Section: metapackages
+Maintainer: Planto AI <vikas@codingjr.online>
+Filename: pool/main/planto-desktop_1.0.145_amd64.deb
+Size: 55487922
+MD5sum: d2451bfb4d4cf16cd881b794848370bc
+SHA1: ee7b2b01c8fd59d9cb15fbfec0bd10730fbf1f66
+SHA256: bdd5192702ae14deb573fca5a353b053c004c804473ca0451c847fcf9c71d47d
+SHA512: 87634a39852a14ebe6841371092d4bbd8f67bbd6f0c162888c6e22185ae34e201b155ace27a3052233a338d696610c6f83f3667682cd057420e3f42b8e7a082f
+Description: PlantoOS desktop experience (themes, branding, Vani UI)
+ Applies the PlantoOS look-and-feel and desktop configuration.
+ Upgrading this package re-applies the UI scripts from /opt/planto.
+
+Package: planto-desktop
+Architecture: amd64
 Version: 1.0.99
 Priority: optional
 Section: metapackages
@@ -26,22 +42,6 @@ MD5sum: d846756189c427e47e05c42df9b6301d
 SHA1: dee9557b0fb4f9bfa3bf6da07d90c1d6904593a6
 SHA256: c07a1a1d4116be073f6d693b373da8e70abf9632ae772886756912af6f16c55e
 SHA512: 52a9f8915d16363213ad39760d50ba1dc3352d99f49f2d3dd91b7f22b1c96c7219ce89c32e53b055716e45ee65b835e8f3e5be902c6cd475a0d290e8265463f6
-Description: PlantoOS desktop experience (themes, branding, Vani UI)
- Applies the PlantoOS look-and-feel and desktop configuration.
- Upgrading this package re-applies the UI scripts from /opt/planto.
-
-Package: planto-desktop
-Architecture: all
-Version: 1.0.9
-Priority: optional
-Section: metapackages
-Maintainer: Planto AI <vikas@codingjr.online>
-Filename: pool/main/planto-desktop_1.0.9_all.deb
-Size: 28835358
-MD5sum: 33e3e8bf39f45edcfa0997c1bd192dc1
-SHA1: ba7adc1d51931c21f1e18eccbe07858f394eb085
-SHA256: 68ff3169d60052f706ad11fd01de6ab35c6b819014c7bac092762d7e147afab2
-SHA512: 027dad3cc604948fcd452d30a2e3e9edcc744a62fcf36a06bd1d6b9ded8e6b076dcf23e59a378fdc9ea14fca1fda685cd7895a05eb2b7679d69563ceec174dda
 Description: PlantoOS desktop experience (themes, branding, Vani UI)
  Applies the PlantoOS look-and-feel and desktop configuration.
  Upgrading this package re-applies the UI scripts from /opt/planto.

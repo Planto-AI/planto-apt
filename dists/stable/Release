@@ -1,23 +1,23 @@
 Architectures: amd64 all
 Codename: stable
 Components: main
-Date: Mon, 07 Dec 2026 16:04:41 +0000
+Date: Mon, 07 Dec 2026 16:11:04 +0000
 Label: PlantoOS
 Origin: PlantoOS
 Suite: stable
 MD5Sum:
- cd3c9dd94bad6e50176f4132e3ac507a              144 Release
- fbaa1aa0ce9b90d769721dd27c01eddf             2135 main/binary-amd64/Packages
- 95ec85ae6966654a299224dac1dc5b1b              891 main/binary-amd64/Packages.gz
+ 259de29d2868e279b2ea0bfad7f11f0b              144 Release
+ c9fea2ff95eda01e3c7e73a6b7bba12d             2143 main/binary-amd64/Packages
+ 5f66d07e905c33489b912c5b7e7a2214              883 main/binary-amd64/Packages.gz
 SHA1:
- a3a630e5c73abee023ed10d16ea7bef35d698a46              144 Release
- 462fc721d99a4fd90cf5662e23ce1a53a242470b             2135 main/binary-amd64/Packages
- 5501b343267382ca675d572ea8f6acf95917e3b5              891 main/binary-amd64/Packages.gz
+ 4163d8a827409db45b5613bef8e822fa36b56fa1              144 Release
+ 8e8d1caa3db5a46d9ca6e9c9d7fa6e3f4dc6f685             2143 main/binary-amd64/Packages
+ b81adb7fff5e0112012b6a5d07cf034d606c42be              883 main/binary-amd64/Packages.gz
 SHA256:
- 65f8143f10f235ef61ff7e9b4c8594399077170ad18810e4d81efb145f641b10              144 Release
- 7ceb7d8ed12d5edcca83a0a2b7193421822461b2048e9e4b5d7b979fd189d151             2135 main/binary-amd64/Packages
- 5fb22db1498c1b58e0edeea37dc38510dec325774bea908305e73249f1340344              891 main/binary-amd64/Packages.gz
+ 27ce68fc36e0ab1250fea7fac3ca338928ccf83ebf3914cbd70c391325c6ddf1              144 Release
+ 1bd344490cce9580d1e515961429b46640a9fd0e34a46dda87380c348b48cd03             2143 main/binary-amd64/Packages
+ f2608f5f121ba08cbed2af63cffe95e4708e96a42c193811b0807648490d5f8d              883 main/binary-amd64/Packages.gz
 SHA512:
- ddbcb937a8c593fee4d69f561d489c1b3a9dbac031713366d4b640ecaafea7a42fdf89463fca9de5e4c96a20a7071c0320b3be3732c570b44f66ff432860ff75              144 Release
- 330c79c3a10815a719189bb666b96650b162297b66f1ef12ef4bd9d0a1029bb63deaec5b6e9574c97ba0864a67d9058ef4f1f7dec639f54ef60e99a79a825fc5             2135 main/binary-amd64/Packages
- de58e545296e7346e04e2de2081dfff8cffbe0d87b2d5a9f9a7cb2ff1bb44335958448e4e6e681368cff0db7b5830cc3e03a19b01a81bec6647cb941bdee5b0a              891 main/binary-amd64/Packages.gz
+ cc28e88db4a656d957bf1e6f0fc1caff2cf725cec38380e26683b43381a62302871642d642bdb071bc2783e74f16a29a6a901c229cc3297eb8ea40a2d1392939              144 Release
+ 31d630e3e1061558d0044675bc8856a1d44d3f4709aa80bcb1d17280e92abbd2061f6dbe0b7ee14927bfb454f756c068f6dd3fd042036c2ed3a7b76aedab81af             2143 main/binary-amd64/Packages
+ 2ca7705af875194dfb40f818ef77b30377550a7507a14a8fd99598733c4ba05e9692541ba6368b4fd375d6559b9f0e05f474630807fa6f2d97f28e57d0c4e624              883 main/binary-amd64/Packages.gz
