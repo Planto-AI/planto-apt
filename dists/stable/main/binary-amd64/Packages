@@ -1,15 +1,15 @@
 Package: planto-desktop
 Architecture: amd64
-Version: 1.0.142
+Version: 1.0.143
 Priority: optional
 Section: metapackages
 Maintainer: Planto AI <vikas@codingjr.online>
-Filename: pool/main/planto-desktop_1.0.142_amd64.deb
-Size: 55487754
-MD5sum: a70d84dea32014a2b0473f74d0c05e5b
-SHA1: fcb91ee75c97103d161509e27b15ce33ccc0753e
-SHA256: 8e7b4e78647814cbef1cbed9b3b135d632d35d3714c87d6c349593ba20c07abc
-SHA512: 7a64bad251a6985ab613dbe142627ffda0b2eac1b00a6647c191afdfd235424d167a2c15efe379f3bde4d2948cc221d1250b4c3601c5b11b51505e0b0869c57b
+Filename: pool/main/planto-desktop_1.0.143_amd64.deb
+Size: 55487892
+MD5sum: 09ba353e42de2ec5a109a0bd0aa58980
+SHA1: b2b384de305bc232784e1d1bbd045109f02ffbc7
+SHA256: 5cb43487bda95f04f99a43ba1209a1231d24ed0816a848eefa93a097dae37e9b
+SHA512: d6bf0ca1c019f015716495935882f8a4436fb3fcda7e0fd854a11f4565206b0c7bb5eadad94e73e2e6321b14dec296e1c82f5b07e5d0a10d01861cc5ca41d1a6
 Description: PlantoOS desktop experience (themes, branding, Vani UI)
  Applies the PlantoOS look-and-feel and desktop configuration.
  Upgrading this package re-applies the UI scripts from /opt/planto.
