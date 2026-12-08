@@ -32,16 +32,16 @@ Description: PlantoOS desktop experience (themes, branding, Vani UI)
 
 Package: planto-desktop
 Architecture: amd64
-Version: 1.0.99
+Version: 1.0.146
 Priority: optional
 Section: metapackages
 Maintainer: Planto AI <vikas@codingjr.online>
-Filename: pool/main/planto-desktop_1.0.99_amd64.deb
-Size: 29826878
-MD5sum: d846756189c427e47e05c42df9b6301d
-SHA1: dee9557b0fb4f9bfa3bf6da07d90c1d6904593a6
-SHA256: c07a1a1d4116be073f6d693b373da8e70abf9632ae772886756912af6f16c55e
-SHA512: 52a9f8915d16363213ad39760d50ba1dc3352d99f49f2d3dd91b7f22b1c96c7219ce89c32e53b055716e45ee65b835e8f3e5be902c6cd475a0d290e8265463f6
+Filename: pool/main/planto-desktop_1.0.146_amd64.deb
+Size: 55505520
+MD5sum: 29f3b61a94aff8db4ef31396179b049a
+SHA1: 783759ab08b46263a0228b729f66a55be6b66b99
+SHA256: 199ee467ccc177898de4f0cf4c91f1c7792f0d769b22e632f7dbcbd80d54d90d
+SHA512: 9a3080f7a84efb95d7f25ef688014613abd2553b8df54c336706630ea8b964396c4afc4c86abc08fb37cb869807ecff4791c98a43daac93da49f7fe4d41fffdb
 Description: PlantoOS desktop experience (themes, branding, Vani UI)
  Applies the PlantoOS look-and-feel and desktop configuration.
  Upgrading this package re-applies the UI scripts from /opt/planto.
